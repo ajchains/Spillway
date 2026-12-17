@@ -1,4 +1,7 @@
 spillway_gpu/
 .vscode/
-bench/results/
+bench/results/*
+!bench/results/t16_r3/
+bench/results/t16_r3/*
+!bench/results/t16_r3/plots/
 build/
